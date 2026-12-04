@@ -315,10 +315,12 @@ h2 .stk-h{display:inline-block;width:auto;height:.95em;vertical-align:-.08em;mar
 .stk-coffee{width:112px;margin:0 0 14px auto}
 /* contact: a speech bubble for "worth saying", a paper plane for sending */
 .contact .wrap{position:relative}
-.stk-lalala{position:absolute;top:-6px;right:0;width:170px;transform:rotate(5deg)}
+.chead{display:flex;align-items:flex-start;justify-content:space-between;gap:24px}
+.chead h2{flex:1 1 auto}
+.stk-lalala{flex:none;width:clamp(110px,12vw,170px);margin-top:-10px;transform:rotate(5deg)}
 .stk-plane{width:74px;margin-left:6px;animation:drift 5s ease-in-out infinite}
 @keyframes drift{50%{translate:8px -8px;rotate:-4deg}}
-@media(max-width:1000px){.stk-lalala{position:static;width:120px;margin:14px 0 -4px auto;transform:rotate(5deg)}}
+@media(max-width:600px){.chead{flex-direction:column;gap:6px}.stk-lalala{width:110px;margin:0 0 0 auto;order:-1}}
 @media(max-width:600px){.stk-plane{display:none}.stk-step{height:52px}.step:nth-child(2) .stk-step{height:68px}.stk-coffee{width:90px}}
 
 /* the hanging Satwick: sits in its own right-hand gutter, never over text */
