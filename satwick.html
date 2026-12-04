@@ -8,11 +8,14 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="satwick.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
+<div class="progress" aria-hidden="true"><i id="prog"></i></div>
 <aside class="side">
   <a class="logo" href="#top" aria-label="Satwick Biradar, home"><b>S</b><span>Satwick<br>Biradar</span></a>
-  <nav aria-label="Sections">
+  <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Open menu"><span></span><span></span></button>
+  <nav aria-label="Sections" id="siteNav">
     <a href="#work">Work</a>
     <a href="#results">Results</a>
     <a href="#stories">Case studies</a>
@@ -62,6 +65,7 @@
     </div>
   </div>
 </section>
+<div class="ticker" aria-hidden="true"><div class="track"><span>Scripts</span><b>✦</b><span>Hooks</span><b>✦</b><span>Newsletters</span><b>✦</b><span>LinkedIn</span><b>✦</b><span>Packaging</span><b>✦</b><span>Strategy</span><b>✦</b><span>Research</span><b>✦</b><span>Storytelling</span><b>✦</b><span>Scripts</span><b>✦</b><span>Hooks</span><b>✦</b><span>Newsletters</span><b>✦</b><span>LinkedIn</span><b>✦</b><span>Packaging</span><b>✦</b><span>Strategy</span><b>✦</b><span>Research</span><b>✦</b><span>Storytelling</span><b>✦</b></div></div>
 <section class="band results" id="results">
   <div class="wrap">
     <h2>What the work did</h2>
@@ -134,7 +138,8 @@
       <div class="step"><div class="n">4</div><h3>Systemise it</h3><p>Workflows and SOPs, so consistency is the default and not a heroic effort.</p></div>
     </div>
   </div>
-  <section class="band testimonials" id="testimonials">
+</section>
+<section class="band testimonials" id="testimonials">
   <div class="wrap">
     <h2>What people say</h2>
     <p class="lede">From clients and people I've worked with.</p>
@@ -142,7 +147,7 @@
     <div class="tgrid">
       <figure class="tcard tvideo">
         <video src="testimonial.mp4" controls preload="metadata" playsinline></video>
-        <figcaption><b>Karan Rana</b><span>[Senior Product Marketing Manager,Swiggy]</span></figcaption>
+        <figcaption><b>Karan Rana</b><span>Senior Product Marketing Manager, Swiggy</span></figcaption>
       </figure>
       <figure class="tcard">
         <a href="recommendation.pdf" target="_blank" rel="noopener" class="tthumb"><img src="recommendation.png" alt="Letter of recommendation from Fries Media"></a>
@@ -154,7 +159,6 @@
 
     </div>
   </div>
-</section>
 </section>
 <section class="band about" id="about">
   <div class="wrap agrid">
@@ -171,6 +175,7 @@
     </div>
   </div>
 </section>
+<div class="ticker rev" aria-hidden="true"><div class="track"><span>Got a story?</span><b>✦</b><span>Let's find the angle</span><b>✦</b><span>Then write it well</span><b>✦</b><span>Got a story?</span><b>✦</b><span>Let's find the angle</span><b>✦</b><span>Then write it well</span><b>✦</b></div></div>
 <section class="band contact" id="contact">
   <div class="wrap">
     <h2>Got something worth saying?</h2>
@@ -186,6 +191,7 @@
     </div>
   </div>
 </section>
+<button class="totop" id="totop" type="button" aria-label="Back to top">↑</button>
 <footer><span>© 2026 Satwick Biradar</span><span>Content strategy &amp; writing</span></footer>
 
 </main>
