@@ -267,3 +267,66 @@ footer{background:var(--side);color:#A9A8AC;font-size:14px;padding:22px max(5vw,
 }
 
 .art.video .t{padding-right:66px}
+
+/* ===== Real content previews ===== */
+.card{position:relative}
+.card:hover{transform:translate(-3px,-3px);box-shadow:6px 6px 0 var(--ink)}
+.art.vid{padding:0;aspect-ratio:16/9;background:#1E1D21}
+.art.vid iframe{width:100%;height:100%;border:0;display:block}
+.art.mail{background:#fff;color:#29282D;padding:0;justify-content:flex-start;gap:0}
+.mbar{display:flex;align-items:center;gap:6px;padding:9px 14px;background:#ECECEC;border-bottom:1px solid #CFCFCF;font-size:12px;color:#5E5D62}
+.mbar i{width:9px;height:9px;border-radius:50%;background:#BDBDC0}
+.mbar span{margin-left:auto}
+.mhead{display:flex;gap:10px;align-items:center;padding:14px 16px 8px}
+.av{flex:none;width:34px;height:34px;border-radius:50%;background:#29282D;color:#E0E0E0;display:grid;place-items:center;font:700 15px "League Spartan",sans-serif}
+.mhead div{display:flex;flex-direction:column;min-width:0}
+.from{font-size:12px;color:#5E5D62}
+.subj{font:700 18px/1.15 "League Spartan",sans-serif;letter-spacing:-.01em}
+.art .ex{margin:0;padding:4px 16px 16px;font-size:14px;line-height:1.5;color:#3A393F;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.art.essay{background:#fff;color:#29282D;justify-content:flex-start;gap:10px}
+.art.essay .sub{font-size:12px;font-weight:700;color:#5E5D62;border-bottom:1px solid #CFCFCF;padding-bottom:8px}
+.art.essay .t{font:800 24px/1.08 "League Spartan",sans-serif}
+.art.essay .ex{padding:0;font-style:italic}
+.art.li img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.art.li img+.k,.art.li img~.t{display:none}
+.body .kk{font-size:12px;font-weight:700;color:var(--soft)}
+.body .tt{font:700 18px/1.15 "League Spartan",sans-serif;letter-spacing:-.01em}
+.body .go{margin-top:auto;padding-top:8px;font-size:14px;font-weight:700;text-decoration:underline;text-underline-offset:3px;align-self:flex-start}
+.body .go:hover{text-decoration-thickness:2px}
+@media(max-width:600px){.subj{font-size:17px}.art .ex{-webkit-line-clamp:3}}
+.art.mail,.art.essay{flex-direction:column;align-items:stretch;aspect-ratio:auto;min-height:200px}
+.art.mail>*{width:100%}
+
+
+/* ===== Personality: stickers and the hanging Satwick ===== */
+.stk{display:block;height:auto;pointer-events:none;user-select:none}
+/* small sticker sitting after a section heading */
+h2 .stk-h{display:inline-block;width:auto;height:.95em;vertical-align:-.08em;margin-left:.18em;transform:rotate(-6deg)}
+/* hero: the alien, above the intro line that mentions it */
+.intro-wrap{position:relative}
+.stk-ufo{position:absolute;right:4%;bottom:calc(100% + 54px);width:132px;animation:hover 4.5s ease-in-out infinite}
+@keyframes hover{50%{translate:0 -10px}}
+@media(max-width:1100px){.stk-ufo{display:none}}
+/* writing process: one icon per step */
+.step{position:relative}
+.stk-step{position:absolute;top:18px;right:16px;width:auto;height:46px}
+.step:nth-child(2) .stk-step{height:62px;top:10px}
+/* about: coffee, above the skills */
+.stk-coffee{width:112px;margin:0 0 14px auto}
+/* contact: a speech bubble for "worth saying", a paper plane for sending */
+.contact .wrap{position:relative}
+.stk-lalala{position:absolute;top:-6px;right:0;width:170px;transform:rotate(5deg)}
+.stk-plane{width:74px;margin-left:6px;animation:drift 5s ease-in-out infinite}
+@keyframes drift{50%{translate:8px -8px;rotate:-4deg}}
+@media(max-width:1000px){.stk-lalala{position:static;width:120px;margin:14px 0 -4px auto;transform:rotate(5deg)}}
+@media(max-width:600px){.stk-plane{display:none}.stk-step{height:52px}.step:nth-child(2) .stk-step{height:68px}.stk-coffee{width:90px}}
+
+/* the hanging Satwick: sits in its own right-hand gutter, never over text */
+.hanger{display:none}
+@media(min-width:900px){
+ main .band{padding-right:max(5vw,124px)}
+ .hanger{display:block;position:fixed;top:0;right:22px;width:84px;z-index:14;pointer-events:none;transform-origin:50% 0;will-change:transform}
+ .hanger .rope{position:absolute;left:50%;top:0;width:2px;margin-left:-1px;height:var(--len,60px);background:#29282D;box-shadow:0 0 0 1px rgba(224,224,224,.55)}
+ .hanger .hang-img{position:absolute;left:0;top:var(--len,60px);width:84px;height:auto;margin-top:-6px;filter:drop-shadow(0 6px 0 rgba(41,40,45,.12))}
+ .hanger .rope::after{content:"";position:absolute;left:50%;bottom:-3px;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:#29282D}
+}
